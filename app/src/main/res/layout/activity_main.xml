@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:layout_height="match_parent">
+
+    <!-- Habit Name -->
+    <TextView
+        android:id="@+id/tvHabitName"
+        android:text="Drink Water"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Circular Progress Ring (custom looking) -->
+    <ProgressBar
+        android:id="@+id/progressRing"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:max="100"
+        android:progress="0"
+        android:indeterminate="false"
+        android:rotation="-90"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:progressTint="#4CAF50"
+        android:progressBackgroundTint="#BDBDBD"
+        android:layout_centerInParent="true" />
+
+    <!-- Streak Text -->
+    <TextView
+        android:id="@+id/tvStreak"
+        android:text="Streak: 0 days"
+        android:textSize="20sp"
+        android:layout_below="@id/progressRing"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Motivational Quote -->
+    <TextView
+        android:id="@+id/tvQuote"
+        android:text="Stay consistent."
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:layout_below="@id/tvStreak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Complete Habit Button -->
+    <Button
+        android:id="@+id/btnComplete"
+        android:text="Mark as Completed Today"
+        android:layout_below="@id/tvQuote"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</RelativeLayout>
